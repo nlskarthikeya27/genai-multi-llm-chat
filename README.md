@@ -1,4 +1,4 @@
-🤖 GenAI Multi-Model Chatbot (Milestone 2)
+🤖 GenAI Multi-Model Chatbot
 
 A multi-model chatbot with a unified Streamlit UI, supporting both cloud-based Gemini API and local Ollama models.
 This project demonstrates persistent chat history, multi-chat management, streaming responses, and export capability, making it a flexible and practical GenAI application.
